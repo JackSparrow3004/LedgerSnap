@@ -45,9 +45,8 @@ Every bank statement PDF, scanned image, receipt photo, OCR pass, reconciliation
 | **Gumroad** | **$29 One-Time** (Setup.exe + Portable ZIP) | [docuforgehq.gumroad.com/l/ledgersnap](https://docuforgehq.gumroad.com/l/ledgersnap) |
 | **itch.io** | **$29 One-Time** (Windows Installer + 100 Keys) | [docuforge.itch.io/ledgersnap](https://docuforge.itch.io/ledgersnap) |
 | **Whop** | **$29 One-Time** + **40% Affiliate Program** | [whop.com/docuforge-studio/ledgersnap-app](https://whop.com/docuforge-studio/ledgersnap-app/) |
+| **Microsoft Store** | **LedgerSnap — Free Trial (Zero SmartScreen)** | [apps.microsoft.com/detail/9NTXW8NLW4XL](https://apps.microsoft.com/detail/9NTXW8NLW4XL) |
 | **Privacy Policy** | Zero Financial Upload Guarantee | [docuforge-studio.trungle300415.workers.dev/privacy.html](https://docuforge-studio.trungle300415.workers.dev/privacy.html) |
-
-*(Microsoft Store link will be added here and on the [Product Hub](https://docuforge-studio.trungle300415.workers.dev/#ledgersnap) once certified.)*
 
 ---
 
